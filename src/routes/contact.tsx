@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Github, Linkedin, ArrowUpRight, Send } from "lucide-react";
+import { Mail, Instagram, Linkedin, ArrowUpRight, Send } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
