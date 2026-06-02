@@ -18,7 +18,7 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
-const RECIPIENT = "hello@example.com";
+const RECIPIENT = "petrakhs.bpl@gmail.com";
 
 const channels = [
   { icon: Mail, label: "Email", value: "petrakhs.bpl@gmail.com", href: "mailto:petrakhs.bpl@gmail.com" },
