@@ -1,7 +1,4 @@
 import { Link } from "@tanstack/react-router";
-import { LogIn, LogOut, Shield } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
-import { useAuth } from "@/hooks/use-auth";
 
 const links = [
   { to: "/", label: "Home" },
@@ -11,8 +8,6 @@ const links = [
 ] as const;
 
 export function Nav() {
-  const { user, isAdmin } = useAuth();
-
   return (
     <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/60 border-b border-border/40">
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
@@ -35,27 +30,6 @@ export function Nav() {
               </Link>
             </li>
           ))}
-          <li>
-            {user ? (
-              <button
-                onClick={() => supabase.auth.signOut()}
-                className="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-muted-foreground hover:text-mint transition-colors"
-                title={isAdmin ? "Signed in as admin" : "Sign out"}
-              >
-                {isAdmin && <Shield className="w-3.5 h-3.5 text-mint" />}
-                <LogOut className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">Sign out</span>
-              </button>
-            ) : (
-              <Link
-                to="/auth"
-                className="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-muted-foreground hover:text-mint transition-colors"
-              >
-                <LogIn className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">Admin</span>
-              </Link>
-            )}
-          </li>
         </ul>
       </nav>
     </header>
