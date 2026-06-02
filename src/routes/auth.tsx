@@ -14,16 +14,9 @@ export const Route = createFileRoute("/auth")({
   component: AuthPage,
 });
 
-// Single hard-coded admin. UI accepts username "root" / password "root".
-// Internally mapped to a fixed Supabase account.
-const ADMIN_USERNAME = "root";
-const ADMIN_PASSWORD = "root";
-const INTERNAL_EMAIL = "root@admin.local";
-const INTERNAL_PASSWORD = "rootroot";
-
 function AuthPage() {
   const navigate = useNavigate();
-  const [username, setUsername] = useState("");
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -35,15 +28,8 @@ function AuthPage() {
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    if (username !== ADMIN_USERNAME || password !== ADMIN_PASSWORD) {
-      toast.error("Invalid credentials");
-      return;
-    }
     setBusy(true);
-    const { error } = await supabase.auth.signInWithPassword({
-      email: INTERNAL_EMAIL,
-      password: INTERNAL_PASSWORD,
-    });
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
     setBusy(false);
     if (error) return toast.error(error.message);
     toast.success("Signed in");
@@ -60,13 +46,13 @@ function AuthPage() {
 
       <form onSubmit={submit} className="mt-8 p-6 rounded-2xl bg-surface border border-border/60 flex flex-col gap-4">
         <div>
-          <label className="text-xs uppercase tracking-widest text-muted-foreground">Username</label>
+          <label className="text-xs uppercase tracking-widest text-muted-foreground">Email</label>
           <input
-            type="text"
-            value={username}
-            onChange={(e) => setUsername(e.target.value)}
-            autoComplete="username"
-            maxLength={64}
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            autoComplete="email"
+            maxLength={255}
             className="mt-2 w-full bg-muted/40 border border-border/40 rounded-lg px-3 py-2 text-sm outline-none focus:border-mint/60"
             required
           />
@@ -78,7 +64,7 @@ function AuthPage() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             autoComplete="current-password"
-            maxLength={64}
+            maxLength={128}
             className="mt-2 w-full bg-muted/40 border border-border/40 rounded-lg px-3 py-2 text-sm outline-none focus:border-mint/60"
             required
           />
