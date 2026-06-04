@@ -126,9 +126,9 @@ function ContactPage() {
           />
         </div>
 
-        <Button type="submit" className="bg-mint text-background hover:bg-mint/90">
-          <Send className="w-4 h-4" />
-          Send message
+        <Button type="submit" disabled={sending} className="bg-mint text-background hover:bg-mint/90">
+          {sending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
+          {sending ? "Sending..." : "Send message"}
         </Button>
       </form>
 
