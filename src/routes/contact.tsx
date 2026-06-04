@@ -83,7 +83,7 @@ function ContactPage() {
         <div>
           <h2 className="font-display text-2xl font-semibold">Send a message</h2>
           <p className="text-sm text-muted-foreground mt-1">
-            Fill in the form and your default mail app will open with your message ready to send.
+            Fill in the form below — your message goes straight to my inbox.
           </p>
         </div>
 
