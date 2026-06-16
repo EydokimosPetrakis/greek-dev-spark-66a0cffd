@@ -6,9 +6,9 @@ export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
       { title: "Projects — Eydokimos Petrakis" },
-      { name: "description", content: "Selected projects by Eydokimos Petrakis — web apps, data pipelines, and embedded firmware." },
+      { name: "description", content: "Selected websites by Eydokimos Petrakis and early Unity 3D experiments." },
       { property: "og:title", content: "Projects — Eydokimos Petrakis" },
-      { property: "og:description", content: "A selection of recent work across React, Python and C." },
+      { property: "og:description", content: "Websites built with React & Tailwind, plus learning projects in Unity." },
     ],
   }),
   component: ProjectsPage,
@@ -21,7 +21,7 @@ function ProjectsPage() {
         <span className="text-xs uppercase tracking-widest text-mint font-medium">Portfolio</span>
         <h1 className="mt-3 text-5xl sm:text-6xl font-display font-bold">Projects</h1>
         <p className="mt-5 text-lg text-muted-foreground leading-relaxed">
-          A working archive — full-stack web platforms, data tooling, and lower-level systems work.
+          A working archive — websites I've built and small Unity 3D experiments along the way.
         </p>
       </header>
 
