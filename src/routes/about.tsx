@@ -4,18 +4,18 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About — Eydokimos Petrakis" },
-      { name: "description", content: "About Eydokimos Petrakis, Full Stack Developer working with React, Python and C." },
+      { name: "description", content: "About Eydokimos Petrakis, Website Developer working with React & Tailwind and learning Unity 3D." },
       { property: "og:title", content: "About — Eydokimos Petrakis" },
-      { property: "og:description", content: "Full Stack Developer based in Greece, partnered with 2GreekDevs." },
+      { property: "og:description", content: "Website Developer based in Greece, exploring 3D game dev with Unity." },
     ],
   }),
   component: AboutPage,
 });
 
 const skills = [
-  { group: "Frontend", items: ["HTML", "TailwindCSS", "JavaScript", "React"] },
-  { group: "Backend", items: ["Python", "Node.js", "REST APIs"] },
-  { group: "Systems", items: ["C", "Embedded", "Linux"] },
+  { group: "Web", items: ["HTML", "CSS", "TailwindCSS", "JavaScript", "React"] },
+  { group: "Game Dev", items: ["Unity", "C#", "3D Modeling (learning)"] },
+  { group: "Tools", items: ["Git", "VS Code", "Figma"] },
 ];
 
 function AboutPage() {
@@ -29,20 +29,18 @@ function AboutPage() {
       <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-10">
         <div className="md:col-span-2 space-y-5 text-lg text-muted-foreground leading-relaxed">
           <p>
-            I'm a <span className="text-foreground font-medium">Full Stack Developer</span> who
-            cares about clean architecture, sharp UI, and software that feels considered.
+            I'm a <span className="text-foreground font-medium">Website Developer</span> who
+            cares about clean layouts, sharp UI, and sites that feel considered.
           </p>
           <p>
-            I move comfortably between the browser and the metal — from React interfaces and
-            Tailwind design systems to Python data work and C systems programming.
+            I work with React, Tailwind and modern JavaScript to ship responsive, accessible
+            websites — and right now I'm spending my evenings learning{" "}
+            <span className="text-foreground font-medium">Unity</span> and{" "}
+            <span className="text-foreground font-medium">C#</span> to build my first 3D game.
           </p>
           <p>
-            Today, I'm helping ship product at{" "}
-            <a href="https://2greekdevs.gr" target="_blank" rel="noreferrer" className="text-mint hover:underline">
-              2GreekDevs
-            </a>
-            , a Greek developer collective building digital products for startups and
-            growing teams.
+            I'm based in Greece and open to web projects, freelance gigs, and collabs on small
+            indie game ideas.
           </p>
         </div>
 

@@ -7,14 +7,14 @@ import { ArrowRight, Code2, Sparkles, Star, Terminal } from "lucide-react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Eydokimos Petrakis — Full Stack Developer" },
-      { name: "description", content: "Full Stack Developer crafting modern web apps with React, Python and C." },
+      { title: "Eydokimos Petrakis — Website Developer & Unity 3D" },
+      { name: "description", content: "Website Developer crafting modern sites and learning 3D game dev with Unity." },
     ],
   }),
   component: Index,
 });
 
-const skills = ["HTML", "TailwindCSS", "JavaScript", "React", "Python", "C"];
+const skills = ["HTML", "CSS", "TailwindCSS", "JavaScript", "React", "Unity", "C#"];
 
 function Index() {
   const featured = projects.filter((p) => p.featured);
@@ -29,14 +29,14 @@ function Index() {
           Available for new projects
         </div>
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold leading-[0.95] max-w-5xl">
-          Full Stack Developer<br />
-          building <span className="text-mint">clean</span>,<br />
-          <span className="italic font-light">considered</span> software.
+          Website Developer<br />
+          building <span className="text-mint">clean</span> sites &<br />
+          <span className="italic font-light">learning</span> Unity 3D.
         </h1>
         <p className="mt-8 max-w-2xl text-lg text-muted-foreground leading-relaxed">
-          I'm <span className="text-foreground font-medium">Eydokimos Petrakis</span> — a developer
-          working across the stack with React, Python and C. Currently helping ship product at
-          a Greek dev studio.
+          I'm <span className="text-foreground font-medium">Eydokimos Petrakis</span> — a website
+          developer working with React and Tailwind, and currently exploring 3D game
+          development with Unity and C#.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
@@ -64,7 +64,7 @@ function Index() {
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-display font-semibold mb-5">
-              Pragmatic stack, used end-to-end.
+              Website craft, learning 3D.
             </h2>
             <div className="flex flex-wrap gap-2">
               {skills.map((s) => (
