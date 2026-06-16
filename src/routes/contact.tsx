@@ -25,7 +25,7 @@ const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURI
 const channels = [
   { icon: Mail, label: "Email", value: RECIPIENT, href: GMAIL_COMPOSE },
   { icon: Instagram, label: "Instagram", value: "instagram/eydokimos", href: "https://www.instagram.com/eydokim0s_07/" },
-  { icon: Linkedin, label: "LinkedIn", value: "Eydokimos Petrakis", href: "https://www.linkedin.com/in/master-dev-1191a4321" },
+  { icon: Linkedin, label: "LinkedIn", value: "Eydokimos Petrakis", href: "https://www.linkedin.com/in/master-dev-1191a4321/" },
 ];
 
 function ContactPage() {
