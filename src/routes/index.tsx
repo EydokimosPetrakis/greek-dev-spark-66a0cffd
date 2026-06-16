@@ -7,14 +7,14 @@ import { ArrowRight, Code2, Sparkles, Star, Terminal } from "lucide-react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Eydokimos Petrakis — Full Stack Developer" },
-      { name: "description", content: "Full Stack Developer crafting modern web apps with React, Python and C." },
+      { title: "Eydokimos Petrakis — Website Developer & Unity 3D" },
+      { name: "description", content: "Website Developer crafting modern sites and learning 3D game dev with Unity." },
     ],
   }),
   component: Index,
 });
 
-const skills = ["HTML", "TailwindCSS", "JavaScript", "React", "Python", "C"];
+const skills = ["HTML", "CSS", "TailwindCSS", "JavaScript", "React", "Unity", "C#"];
 
 function Index() {
   const featured = projects.filter((p) => p.featured);
