@@ -29,14 +29,14 @@ function Index() {
           Available for new projects
         </div>
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold leading-[0.95] max-w-5xl">
-          Full Stack Developer<br />
-          building <span className="text-mint">clean</span>,<br />
-          <span className="italic font-light">considered</span> software.
+          Website Developer<br />
+          building <span className="text-mint">clean</span> sites &<br />
+          <span className="italic font-light">learning</span> Unity 3D.
         </h1>
         <p className="mt-8 max-w-2xl text-lg text-muted-foreground leading-relaxed">
-          I'm <span className="text-foreground font-medium">Eydokimos Petrakis</span> — a developer
-          working across the stack with React, Python and C. Currently helping ship product at
-          a Greek dev studio.
+          I'm <span className="text-foreground font-medium">Eydokimos Petrakis</span> — a website
+          developer working with React and Tailwind, and currently exploring 3D game
+          development with Unity and C#.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
