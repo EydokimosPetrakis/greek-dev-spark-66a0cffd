@@ -19,11 +19,7 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
-// 🔧 Replace with your ngrok URL pointing at XAMPP, e.g.
-// "https://abc123.ngrok-free.app/contact.php"
-const XAMPP_ENDPOINT = "http://localhost/contact.php";
-
-const RECIPIENT = "petrakhs.bpl@gmail.com";
+const RECIPIENT = "masterdev679@gmail.com";
 const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(RECIPIENT)}`;
 
 const channels = [
@@ -43,7 +39,7 @@ function ContactPage() {
     if (sending) return;
     setSending(true);
     try {
-      const res = await fetch(XAMPP_ENDPOINT, {
+      const res = await fetch("/api/public/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name: username, email: gmail, message: paragraph }),
