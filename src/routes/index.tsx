@@ -64,7 +64,7 @@ function Index() {
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-display font-semibold mb-5">
-              Pragmatic stack, used end-to-end.
+              Website craft, learning 3D.
             </h2>
             <div className="flex flex-wrap gap-2">
               {skills.map((s) => (
