@@ -4,18 +4,18 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About — Eydokimos Petrakis" },
-      { name: "description", content: "About Eydokimos Petrakis, Full Stack Developer working with React, Python and C." },
+      { name: "description", content: "About Eydokimos Petrakis, Website Developer working with React & Tailwind and learning Unity 3D." },
       { property: "og:title", content: "About — Eydokimos Petrakis" },
-      { property: "og:description", content: "Full Stack Developer based in Greece, partnered with 2GreekDevs." },
+      { property: "og:description", content: "Website Developer based in Greece, exploring 3D game dev with Unity." },
     ],
   }),
   component: AboutPage,
 });
 
 const skills = [
-  { group: "Frontend", items: ["HTML", "TailwindCSS", "JavaScript", "React"] },
-  { group: "Backend", items: ["Python", "Node.js", "REST APIs"] },
-  { group: "Systems", items: ["C", "Embedded", "Linux"] },
+  { group: "Web", items: ["HTML", "CSS", "TailwindCSS", "JavaScript", "React"] },
+  { group: "Game Dev", items: ["Unity", "C#", "3D Modeling (learning)"] },
+  { group: "Tools", items: ["Git", "VS Code", "Figma"] },
 ];
 
 function AboutPage() {
