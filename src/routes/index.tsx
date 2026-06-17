@@ -33,11 +33,6 @@ function Index() {
           building <span className="text-mint">clean</span> sites &<br />
           <span className="italic font-light">learning</span> Unity 3D.
         </h1>
-        <p className="mt-8 max-w-2xl text-lg text-muted-foreground leading-relaxed">
-          I'm <span className="text-foreground font-medium">Eydokimos Petrakis</span> — a website
-          developer working with React and Tailwind, and currently exploring 3D game
-          development with Unity and C#.
-        </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             to="/projects"
