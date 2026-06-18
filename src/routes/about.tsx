@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useLang } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -12,36 +13,34 @@ export const Route = createFileRoute("/about")({
   component: AboutPage,
 });
 
-const skills = [
-  { group: "Web", items: ["HTML", "CSS", "TailwindCSS", "JavaScript", "React"] },
-  { group: "Game Dev", items: ["Unity", "C#", "3D Modeling (learning)"] },
-  { group: "Tools", items: ["Git", "VS Code", "Figma"] },
-];
-
 function AboutPage() {
+  const { t } = useLang();
+  const skills = [
+    { group: t("about.skills.web"), items: ["HTML", "CSS", "TailwindCSS", "JavaScript", "React"] },
+    { group: t("about.skills.game"), items: ["Unity", "C#", "3D Modeling"] },
+    { group: t("about.skills.tools"), items: ["Git", "VS Code", "Figma"] },
+  ];
+
   return (
     <div className="max-w-5xl mx-auto px-6 pt-16 sm:pt-24">
-      <span className="text-xs uppercase tracking-widest text-mint font-medium">About</span>
-      <h1 className="mt-3 text-5xl sm:text-6xl font-display font-bold">
-        Hey, I'm Eydokimos.
-      </h1>
+      <span className="text-xs uppercase tracking-widest text-mint font-medium">{t("about.eyebrow")}</span>
+      <h1 className="mt-3 text-5xl sm:text-6xl font-display font-bold">{t("about.title")}</h1>
 
       <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-10">
         <div className="md:col-span-2 space-y-5 text-lg text-muted-foreground leading-relaxed">
           <p>
-            I'm a <span className="text-foreground font-medium">Website Developer</span> who
-            cares about clean layouts, sharp UI, and sites that feel considered.
+            {t("about.p1.a")}
+            <span className="text-foreground font-medium">{t("about.p1.role")}</span>
+            {t("about.p1.b")}
           </p>
           <p>
-            I work with React, Tailwind and modern JavaScript to ship responsive, accessible
-            websites — and right now I'm spending my evenings learning{" "}
-            <span className="text-foreground font-medium">Unity</span> and{" "}
-            <span className="text-foreground font-medium">C#</span> to build my first 3D game.
+            {t("about.p2.a")}
+            <span className="text-foreground font-medium">{t("about.p2.unity")}</span>
+            {t("about.p2.and")}
+            <span className="text-foreground font-medium">{t("about.p2.cs")}</span>
+            {t("about.p2.b")}
           </p>
-          <p>
-            I'm based in Greece and open to web projects, freelance gigs, and collabs on small
-            indie game ideas.
-          </p>
+          <p>{t("about.p3")}</p>
         </div>
 
         <aside className="space-y-6">
