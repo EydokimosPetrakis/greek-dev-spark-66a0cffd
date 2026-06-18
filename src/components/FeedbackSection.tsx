@@ -24,6 +24,7 @@ const schema = z.object({
 });
 
 export function FeedbackSection() {
+  const { t } = useLang();
   const [items, setItems] = useState<Feedback[]>([]);
   const [name, setName] = useState("");
   const [comment, setComment] = useState("");
