@@ -29,15 +29,15 @@ const channels = [
 ];
 
 function ContactPage() {
+  const { t } = useLang();
   return (
     <div className="max-w-4xl mx-auto px-6 pt-16 sm:pt-24 pb-24">
-      <span className="text-xs uppercase tracking-widest text-mint font-medium">Contact</span>
+      <span className="text-xs uppercase tracking-widest text-mint font-medium">{t("contact.eyebrow")}</span>
       <h1 className="mt-3 text-5xl sm:text-7xl font-display font-bold leading-[0.95]">
-        Let's build<br />something <span className="text-mint">good.</span>
+        {t("contact.title.a")}<br />{t("contact.title.b")}<span className="text-mint">{t("contact.title.good")}</span>
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-muted-foreground leading-relaxed">
-        Have a project in mind, an idea you want to test, or just want to say hi?
-        Pick a channel — I usually reply within a day.
+        {t("contact.intro")}
       </p>
 
       <form
@@ -46,9 +46,9 @@ function ContactPage() {
         className="mt-12 p-6 sm:p-8 rounded-2xl bg-surface border border-border/60 space-y-6"
       >
         <div>
-          <h2 className="font-display text-2xl font-semibold">Send a message</h2>
+          <h2 className="font-display text-2xl font-semibold">{t("contact.form.title")}</h2>
           <p className="text-sm text-muted-foreground mt-1">
-            Fill in the form below — your message goes straight to my inbox.
+            {t("contact.form.subtitle")}
           </p>
         </div>
 
@@ -56,46 +56,47 @@ function ContactPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <Label htmlFor="name">Name</Label>
+            <Label htmlFor="name">{t("contact.name")}</Label>
             <Input
               id="name"
               name="name"
               type="text"
               required
               maxLength={100}
-              placeholder="Your name"
+              placeholder={t("contact.name.ph")}
             />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="email">Email</Label>
+            <Label htmlFor="email">{t("contact.email")}</Label>
             <Input
               id="email"
               name="email"
               type="email"
               required
               maxLength={255}
-              placeholder="you@gmail.com"
+              placeholder={t("contact.email.ph")}
             />
           </div>
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="message">Message</Label>
+          <Label htmlFor="message">{t("contact.message")}</Label>
           <Textarea
             id="message"
             name="message"
             required
             maxLength={2000}
             rows={6}
-            placeholder="Tell me about your project..."
+            placeholder={t("contact.message.ph")}
           />
         </div>
 
         <Button type="submit" className="bg-mint text-background hover:bg-mint/90">
           <Send className="w-4 h-4" />
-          Send message
+          {t("contact.send")}
         </Button>
       </form>
+
 
       <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
         {channels.map((c) => (
