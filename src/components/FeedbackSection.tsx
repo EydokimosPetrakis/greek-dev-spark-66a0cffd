@@ -87,10 +87,10 @@ export function FeedbackSection() {
       <div className="flex items-end justify-between mb-8 gap-4 flex-wrap">
         <div>
           <span className="text-xs uppercase tracking-widest text-mint font-medium">
-            Visitor feedback
+            {t("fb.eyebrow")}
           </span>
           <h2 className="text-3xl sm:text-4xl font-display font-bold mt-2">
-            Leave a comment & rating
+            {t("fb.title")}
           </h2>
         </div>
         {avg && (
@@ -108,7 +108,7 @@ export function FeedbackSection() {
               ))}
             </div>
             <span>
-              {avg} avg · {items.length} {items.length === 1 ? "review" : "reviews"}
+              {avg} {t("fb.avg.suffix")} · {items.length} {items.length === 1 ? t("fb.avg.review") : t("fb.avg.reviews")}
             </span>
           </div>
         )}
@@ -122,20 +122,20 @@ export function FeedbackSection() {
         >
           <div>
             <label className="text-xs uppercase tracking-widest text-muted-foreground">
-              Your name
+              {t("fb.name")}
             </label>
             <input
               value={name}
               onChange={(e) => setName(e.target.value)}
               maxLength={80}
-              placeholder="Jane Doe"
+              placeholder={t("fb.name.ph")}
               className="mt-2 w-full bg-muted/40 border border-border/40 rounded-lg px-3 py-2 text-sm outline-none focus:border-mint/60 transition-colors"
             />
           </div>
 
           <div>
             <label className="text-xs uppercase tracking-widest text-muted-foreground">
-              Rating
+              {t("fb.rating")}
             </label>
             <div className="mt-2 flex items-center gap-1">
               {[1, 2, 3, 4, 5].map((n) => {
@@ -170,14 +170,14 @@ export function FeedbackSection() {
 
           <div>
             <label className="text-xs uppercase tracking-widest text-muted-foreground">
-              Comment
+              {t("fb.comment")}
             </label>
             <textarea
               value={comment}
               onChange={(e) => setComment(e.target.value)}
               maxLength={1000}
               rows={4}
-              placeholder="Tell me what you think…"
+              placeholder={t("fb.comment.ph")}
               className="mt-2 w-full bg-muted/40 border border-border/40 rounded-lg px-3 py-2 text-sm outline-none focus:border-mint/60 transition-colors resize-none"
             />
             <div className="mt-1 text-xs text-muted-foreground text-right">
@@ -195,7 +195,7 @@ export function FeedbackSection() {
             ) : (
               <Send className="w-4 h-4" />
             )}
-            Submit feedback
+            {t("fb.submit")}
           </button>
         </form>
 
@@ -203,11 +203,11 @@ export function FeedbackSection() {
         <div className="lg:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4 content-start">
           {loading ? (
             <div className="sm:col-span-2 p-8 rounded-2xl bg-surface border border-border/60 text-muted-foreground text-sm">
-              Loading feedback…
+              {t("fb.loading")}
             </div>
           ) : items.length === 0 ? (
             <div className="sm:col-span-2 p-8 rounded-2xl bg-surface border border-border/60 text-muted-foreground text-sm">
-              No feedback yet — be the first to leave one.
+              {t("fb.empty")}
             </div>
           ) : (
             items.map((f) => (
