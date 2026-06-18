@@ -3,6 +3,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { FeedbackSection } from "@/components/FeedbackSection";
 import { projects } from "@/data/projects";
 import { ArrowRight, Code2, Sparkles, Star, Terminal } from "lucide-react";
+import { useLang } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/")({
 const skills = ["HTML", "CSS", "TailwindCSS", "JavaScript", "React", "Unity", "C#"];
 
 function Index() {
+  const { t } = useLang();
   const featured = projects.filter((p) => p.featured);
   const rest = projects.filter((p) => !p.featured).slice(0, 4);
 
@@ -26,40 +28,39 @@ function Index() {
       <section className="relative">
         <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-mint font-medium mb-6">
           <span className="w-2 h-2 rounded-full bg-mint animate-glow" />
-          Available for new projects
+          {t("home.available")}
         </div>
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold leading-[0.95] max-w-5xl">
-          Website Developer<br />
-          building <span className="text-mint">clean</span> sites &<br />
-          <span className="italic font-light">learning</span> Unity 3D.
+          {t("home.hero.line1")}<br />
+          {t("home.hero.line2a")} <span className="text-mint">{t("home.hero.clean")}</span> {t("home.hero.line2b")}<br />
+          <span className="italic font-light">{t("home.hero.learning")}</span> {t("home.hero.line3")}
         </h1>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             to="/projects"
             className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[image:var(--gradient-mint)] text-primary-foreground font-medium hover:shadow-[var(--shadow-glow)] transition-shadow"
           >
-            See my work
+            {t("home.cta.work")}
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
           <Link
             to="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-border hover:border-mint/60 text-foreground font-medium transition-colors"
           >
-            Get in touch
+            {t("home.cta.contact")}
           </Link>
         </div>
       </section>
 
       {/* BENTO GRID */}
       <section className="mt-24 sm:mt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[180px] gap-4">
-        {/* Skills */}
         <div className="sm:col-span-2 lg:col-span-2 lg:row-span-2 p-7 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
           <div className="flex items-center gap-2 text-mint text-sm">
-            <Code2 className="w-4 h-4" /> Toolkit
+            <Code2 className="w-4 h-4" /> {t("home.toolkit")}
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-display font-semibold mb-5">
-              Website craft, learning 3D.
+              {t("home.toolkit.title")}
             </h2>
             <div className="flex flex-wrap gap-2">
               {skills.map((s) => (
@@ -74,21 +75,20 @@ function Index() {
           </div>
         </div>
 
-        {/* 2GreekDevs — hidden */}
         <div className="hidden"></div>
 
         <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
           <Terminal className="w-5 h-5 text-mint" />
           <div>
             <div className="text-3xl font-display font-bold">5+</div>
-            <div className="text-sm text-muted-foreground">Years writing code</div>
+            <div className="text-sm text-muted-foreground">{t("home.years")}</div>
           </div>
         </div>
         <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
           <Sparkles className="w-5 h-5 text-mint" />
           <div>
             <div className="text-3xl font-display font-bold">20+</div>
-            <div className="text-sm text-muted-foreground">Shipped projects</div>
+            <div className="text-sm text-muted-foreground">{t("home.shipped")}</div>
           </div>
         </div>
         <div className="sm:col-span-2 p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between gap-3">
@@ -96,11 +96,11 @@ function Index() {
             {Array.from({ length: 5 }).map((_, i) => (
               <Star key={i} className="w-4 h-4 fill-mint text-mint" />
             ))}
-            <span className="ml-2 text-xs uppercase tracking-widest text-muted-foreground">Client feedback</span>
+            <span className="ml-2 text-xs uppercase tracking-widest text-muted-foreground">{t("home.feedback.label")}</span>
           </div>
           <p className="text-base sm:text-lg leading-relaxed">
             <span className="text-mint">"</span>
-            Eydokimos delivered beyond expectations — clean code, sharp eye, and a calm process from start to ship.
+            {t("home.feedback.quote")}
             <span className="text-mint">"</span>
           </p>
         </div>
@@ -110,11 +110,11 @@ function Index() {
       <section className="mt-24 sm:mt-32">
         <div className="flex items-end justify-between mb-8">
           <div>
-            <span className="text-xs uppercase tracking-widest text-mint font-medium">Selected work</span>
-            <h2 className="text-3xl sm:text-4xl font-display font-bold mt-2">Recent projects</h2>
+            <span className="text-xs uppercase tracking-widest text-mint font-medium">{t("home.selected")}</span>
+            <h2 className="text-3xl sm:text-4xl font-display font-bold mt-2">{t("home.recent")}</h2>
           </div>
           <Link to="/projects" className="text-sm text-mint hover:underline inline-flex items-center gap-1">
-            View all <ArrowRight className="w-4 h-4" />
+            {t("home.viewall")} <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 auto-rows-fr">
@@ -129,7 +129,6 @@ function Index() {
         </div>
       </section>
 
-      {/* FEEDBACK */}
       <FeedbackSection />
     </div>
   );

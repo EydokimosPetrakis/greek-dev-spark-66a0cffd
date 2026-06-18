@@ -1,17 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Instagram, Linkedin, ArrowUpRight, Send, Loader2 } from "lucide-react";
-import { useState, type FormEvent } from "react";
-import { toast } from "sonner";
+import { Mail, Instagram, Linkedin, ArrowUpRight, Send } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
+import { useLang } from "@/i18n/LanguageContext";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Eydokimos Petrakis" },
-      { name: "description", content: "Get in touch with Eydokimos Petrakis for full-stack development projects." },
+      { name: "description", content: "Get in touch with Eydokimos Petrakis for website development projects." },
       { property: "og:title", content: "Contact — Eydokimos Petrakis" },
       { property: "og:description", content: "Open for new projects and collaborations." },
     ],
@@ -21,6 +20,7 @@ export const Route = createFileRoute("/contact")({
 
 const RECIPIENT = "masterdev679@gmail.com";
 const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(RECIPIENT)}`;
+const FORMSPREE_ACTION = "https://formspree.io/f/mykaawey";
 
 const channels = [
   { icon: Mail, label: "Email", value: RECIPIENT, href: GMAIL_COMPOSE },
@@ -29,106 +29,80 @@ const channels = [
 ];
 
 function ContactPage() {
-  const [username, setUsername] = useState("");
-  const [gmail, setGmail] = useState("");
-  const [paragraph, setParagraph] = useState("");
-  const [sending, setSending] = useState(false);
-
-  const handleSubmit = async (e: FormEvent) => {
-    e.preventDefault();
-    if (sending) return;
-    setSending(true);
-    try {
-      const res = await fetch("/api/public/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: username, email: gmail, message: paragraph }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || !data?.ok) throw new Error(data?.error || "Request failed");
-      toast.success("Message sent successfully!", {
-        description: "I'll get back to you soon.",
-        duration: 10000,
-      });
-      setUsername(""); setGmail(""); setParagraph("");
-    } catch {
-      toast.error("Failed to send message", {
-        description: "Please try again later or email me directly.",
-        duration: 10000,
-      });
-    } finally {
-      setSending(false);
-    }
-  };
-
+  const { t } = useLang();
   return (
     <div className="max-w-4xl mx-auto px-6 pt-16 sm:pt-24 pb-24">
-      <span className="text-xs uppercase tracking-widest text-mint font-medium">Contact</span>
+      <span className="text-xs uppercase tracking-widest text-mint font-medium">{t("contact.eyebrow")}</span>
       <h1 className="mt-3 text-5xl sm:text-7xl font-display font-bold leading-[0.95]">
-        Let's build<br />something <span className="text-mint">good.</span>
+        {t("contact.title.a")}<br />{t("contact.title.b")}<span className="text-mint">{t("contact.title.good")}</span>
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-muted-foreground leading-relaxed">
-        Have a project in mind, an idea you want to test, or just want to say hi?
-        Pick a channel — I usually reply within a day.
+        {t("contact.intro")}
       </p>
 
       <form
+<<<<<<< HEAD
         action="https://formspree.io/f/mykaawey"
         method="POST"
         onSubmit={handleSubmit}
+=======
+        action={FORMSPREE_ACTION}
+        method="POST"
+>>>>>>> f8d13c58dc602e9f1e469bbe740fd9b9dd5d44b5
         className="mt-12 p-6 sm:p-8 rounded-2xl bg-surface border border-border/60 space-y-6"
       >
         <div>
-          <h2 className="font-display text-2xl font-semibold">Send a message</h2>
+          <h2 className="font-display text-2xl font-semibold">{t("contact.form.title")}</h2>
           <p className="text-sm text-muted-foreground mt-1">
-            Fill in the form below — your message goes straight to my inbox.
+            {t("contact.form.subtitle")}
           </p>
         </div>
 
+        <input type="text" name="_gotcha" className="hidden" tabIndex={-1} autoComplete="off" />
+
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <Label htmlFor="username">Username</Label>
+            <Label htmlFor="name">{t("contact.name")}</Label>
             <Input
-              id="username"
+              id="name"
+              name="name"
+              type="text"
               required
               maxLength={100}
-              value={username}
-              onChange={(e) => setUsername(e.target.value)}
-              placeholder="Your name"
+              placeholder={t("contact.name.ph")}
             />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="gmail">Gmail</Label>
+            <Label htmlFor="email">{t("contact.email")}</Label>
             <Input
-              id="gmail"
+              id="email"
+              name="email"
               type="email"
               required
               maxLength={255}
-              value={gmail}
-              onChange={(e) => setGmail(e.target.value)}
-              placeholder="you@gmail.com"
+              placeholder={t("contact.email.ph")}
             />
           </div>
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="paragraph">Paragraph</Label>
+          <Label htmlFor="message">{t("contact.message")}</Label>
           <Textarea
-            id="paragraph"
+            id="message"
+            name="message"
             required
             maxLength={2000}
             rows={6}
-            value={paragraph}
-            onChange={(e) => setParagraph(e.target.value)}
-            placeholder="Tell me about your project..."
+            placeholder={t("contact.message.ph")}
           />
         </div>
 
-        <Button type="submit" disabled={sending} className="bg-mint text-background hover:bg-mint/90">
-          {sending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
-          {sending ? "Sending..." : "Send message"}
+        <Button type="submit" className="bg-mint text-background hover:bg-mint/90">
+          <Send className="w-4 h-4" />
+          {t("contact.send")}
         </Button>
       </form>
+
 
       <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
         {channels.map((c) => (
@@ -151,3 +125,4 @@ function ContactPage() {
     </div>
   );
 }
+
