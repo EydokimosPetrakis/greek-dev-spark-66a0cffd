@@ -41,14 +41,8 @@ function ContactPage() {
       </p>
 
       <form
-<<<<<<< HEAD
-        action="https://formspree.io/f/mykaawey"
-        method="POST"
-        onSubmit={handleSubmit}
-=======
         action={FORMSPREE_ACTION}
         method="POST"
->>>>>>> f8d13c58dc602e9f1e469bbe740fd9b9dd5d44b5
         className="mt-12 p-6 sm:p-8 rounded-2xl bg-surface border border-border/60 space-y-6"
       >
         <div>
