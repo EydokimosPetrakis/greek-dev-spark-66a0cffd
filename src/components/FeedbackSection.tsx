@@ -13,15 +13,16 @@ type Feedback = {
   created_at: string;
 };
 
-const schema = z.object({
-  name: z.string().trim().min(1, "Name is required").max(80, "Name is too long"),
-  rating: z.number().int().min(1, "Please choose a rating").max(5),
-  comment: z
-    .string()
-    .trim()
-    .min(1, "Comment cannot be empty")
-    .max(1000, "Comment must be under 1000 characters"),
-});
+const makeSchema = (t: (k: string) => string) =>
+  z.object({
+    name: z.string().trim().min(1, t("fb.err.name.required")).max(80, t("fb.err.name.long")),
+    rating: z.number().int().min(1, t("fb.err.rating")).max(5),
+    comment: z
+      .string()
+      .trim()
+      .min(1, t("fb.err.comment.required"))
+      .max(1000, t("fb.err.comment.long")),
+  });
 
 export function FeedbackSection() {
   const { t } = useLang();
