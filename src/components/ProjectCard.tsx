@@ -3,8 +3,13 @@ import { ArrowUpRight } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 
 export function ProjectCard({ project, size = "md" }: { project: Project; size?: "sm" | "md" | "lg" }) {
+  const { t } = useLang();
+  const tTitleKey = `proj.${project.slug}.title`;
+  const tDescKey = `proj.${project.slug}.desc`;
+  const title = t(tTitleKey) === tTitleKey ? project.title : t(tTitleKey);
+  const description = t(tDescKey) === tDescKey ? project.description : t(tDescKey);
   const padding = size === "lg" ? "p-8 sm:p-10" : size === "sm" ? "p-5" : "p-6 sm:p-7";
-  const title = size === "lg" ? "text-3xl sm:text-4xl" : size === "sm" ? "text-lg" : "text-xl";
+  const titleSize = size === "lg" ? "text-3xl sm:text-4xl" : size === "sm" ? "text-lg" : "text-xl";
 
   const Wrapper: React.ElementType = project.link ? "a" : "div";
   const wrapperProps = project.link
