@@ -1,5 +1,6 @@
 import type { Project } from "@/data/projects";
 import { ArrowUpRight } from "lucide-react";
+import { useLang } from "@/i18n/LanguageContext";
 
 export function ProjectCard({ project, size = "md" }: { project: Project; size?: "sm" | "md" | "lg" }) {
   const padding = size === "lg" ? "p-8 sm:p-10" : size === "sm" ? "p-5" : "p-6 sm:p-7";
