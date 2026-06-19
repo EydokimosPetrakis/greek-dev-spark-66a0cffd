@@ -31,8 +31,8 @@ export function ProjectCard({ project, size = "md" }: { project: Project; size?:
             <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-mint group-hover:-translate-y-1 group-hover:translate-x-1 transition-all" />
           )}
         </div>
-        <h3 className={`${title} font-display font-semibold mb-2`}>{project.title}</h3>
-        <p className="text-sm text-muted-foreground leading-relaxed">{project.description}</p>
+        <h3 className={`${titleSize} font-display font-semibold mb-2`}>{title}</h3>
+        <p className="text-sm text-muted-foreground leading-relaxed">{description}</p>
       </div>
 
       <div className="relative flex flex-wrap gap-2 mt-5">
