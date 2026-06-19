@@ -55,9 +55,9 @@ export function FeedbackSection() {
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    const parsed = schema.safeParse({ name, comment, rating });
+    const parsed = makeSchema(t).safeParse({ name, comment, rating });
     if (!parsed.success) {
-      toast.error(parsed.error.issues[0]?.message ?? "Invalid input");
+      toast.error(parsed.error.issues[0]?.message ?? t("fb.toast.invalid"));
       return;
     }
     setSubmitting(true);
@@ -68,14 +68,14 @@ export function FeedbackSection() {
       .single();
     setSubmitting(false);
     if (error) {
-      toast.error("Could not submit feedback. Try again.");
+      toast.error(t("fb.toast.error"));
       return;
     }
     setItems((prev) => [data as Feedback, ...prev].slice(0, 12));
     setName("");
     setComment("");
     setRating(0);
-    toast.success("Thanks for the feedback!");
+    toast.success(t("fb.toast.success"));
   };
 
   const avg =
