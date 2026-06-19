@@ -57,7 +57,7 @@ const translations: Record<Lang, Dict> = {
     "projects.eyebrow": "Portfolio",
     "projects.title": "Projects",
     "projects.intro": "A working archive — websites I've built and small Unity 3D experiments along the way.",
-
+    
     // Contact
     "contact.eyebrow": "Contact",
     "contact.title.a": "Let's build",
