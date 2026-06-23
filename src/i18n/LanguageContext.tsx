@@ -109,6 +109,7 @@ const translations: Record<Lang, Dict> = {
     "proj.react-component-lib.title": "React Component Library",
     "proj.react-component-lib.desc": "Internal design-system library with 40+ accessible components, full TypeScript support, and Storybook docs.",
   },
+  /* Ελληνικά */
   el: {
     "nav.home": "Αρχική",
     "nav.projects": "Έργα",
@@ -123,7 +124,7 @@ const translations: Record<Lang, Dict> = {
     "home.hero.line2a": "φτιάχνω",
     "home.hero.clean": "καθαρά",
     "home.hero.line2b": "sites &",
-    /*"home.hero.learning": "", Κενό*/
+    /* "home.hero.learning": "", Κενό */
     "home.hero.line3": "Unity 3D.",
     "home.cta.work": "Δες τη δουλειά μου",
     "home.cta.contact": "Επικοινωνία",
