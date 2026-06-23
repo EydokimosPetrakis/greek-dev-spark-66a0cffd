@@ -13,15 +13,16 @@ type Feedback = {
   created_at: string;
 };
 
-const schema = z.object({
-  name: z.string().trim().min(1, "Name is required").max(80, "Name is too long"),
-  rating: z.number().int().min(1, "Please choose a rating").max(5),
-  comment: z
-    .string()
-    .trim()
-    .min(1, "Comment cannot be empty")
-    .max(1000, "Comment must be under 1000 characters"),
-});
+const makeSchema = (t: (k: string) => string) =>
+  z.object({
+    name: z.string().trim().min(1, t("fb.err.name.required")).max(80, t("fb.err.name.long")),
+    rating: z.number().int().min(1, t("fb.err.rating")).max(5),
+    comment: z
+      .string()
+      .trim()
+      .min(1, t("fb.err.comment.required"))
+      .max(1000, t("fb.err.comment.long")),
+  });
 
 export function FeedbackSection() {
   const { t } = useLang();
@@ -54,9 +55,9 @@ export function FeedbackSection() {
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    const parsed = schema.safeParse({ name, comment, rating });
+    const parsed = makeSchema(t).safeParse({ name, comment, rating });
     if (!parsed.success) {
-      toast.error(parsed.error.issues[0]?.message ?? "Invalid input");
+      toast.error(parsed.error.issues[0]?.message ?? t("fb.toast.invalid"));
       return;
     }
     setSubmitting(true);
@@ -67,14 +68,14 @@ export function FeedbackSection() {
       .single();
     setSubmitting(false);
     if (error) {
-      toast.error("Could not submit feedback. Try again.");
+      toast.error(t("fb.toast.error"));
       return;
     }
     setItems((prev) => [data as Feedback, ...prev].slice(0, 12));
     setName("");
     setComment("");
     setRating(0);
-    toast.success("Thanks for the feedback!");
+    toast.success(t("fb.toast.success"));
   };
 
   const avg =
