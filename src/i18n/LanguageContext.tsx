@@ -33,7 +33,7 @@ const translations: Record<Lang, Dict> = {
     "home.feedback.label": "Client feedback",
     "home.feedback.quote":
       "Eydokimos delivered beyond expectations — clean code, sharp eye, and a calm process from start to ship.",
-    "home.selected": "Selected work",
+    "home.selected": "Team work",
     "home.recent": "Recent projects",
     "home.viewall": "View all",
 
@@ -108,13 +108,13 @@ const translations: Record<Lang, Dict> = {
     "home.cta.work": "Δες τη δουλειά μου",
     "home.cta.contact": "Επικοινωνία",
     "home.toolkit": "Εργαλεία",
-    "home.toolkit.title": "Φτιάχνω sites, μαθαίνω 3D.",
-    "home.years": "Χρόνια στον κώδικα",
+    "home.toolkit.title": "Φτιάχνω websites με τις παρακάτω γλώσσες.",
+    "home.years": " Απασχόληση με τον κώδικα",
     "home.shipped": "Έργα που παρέδωσα",
     "home.feedback.label": "Σχόλιο πελάτη",
     "home.feedback.quote":
       "Ο Ευδόκιμος παρέδωσε πέρα από κάθε προσδοκία — καθαρός κώδικας, οξύ μάτι και ήρεμη διαδικασία από την αρχή ως το τέλος.",
-    "home.selected": "Επιλεγμένη δουλειά",
+    "home.selected": "Ομαδική δουλειά",
     "home.recent": "Πρόσφατα έργα",
     "home.viewall": "Δες όλα",
 
