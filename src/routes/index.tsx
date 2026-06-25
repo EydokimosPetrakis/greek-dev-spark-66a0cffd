@@ -93,7 +93,7 @@ function Index() {
         <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
           <Sparkles className="w-5 h-5 text-mint" />
           <div>
-            <div className="text-3xl font-display font-bold">20+</div>
+            <div className="text-3xl font-display font-bold">2+</div>
             <div className="text-sm text-muted-foreground">{t("home.shipped")}</div>
           </div>
         </div>
