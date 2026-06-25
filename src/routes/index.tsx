@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const skills = ["HTML", "CSS", "TailwindCSS", "JavaScript", "React", "Unity", "C#"];
+const skills = ["HTML", "CSS", "JavaScript", "React"];
 
 function Index() {
   const { t } = useLang();
