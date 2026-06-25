@@ -61,6 +61,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google-site-verification", content: "VYbR--kURNycO_1tOZ4ZQDl3EY_znnhXl3cO4qCFHNE" },
       { title: "Eydokimos Petrakis — Website Developer & Unity 3D" },
       { name: "description", content: "Portfolio of Eydokimos Petrakis, Website Developer building modern sites with React & Tailwind, and learning Unity 3D game dev." },
       { name: "author", content: "Eydokimos Petrakis" },
