@@ -5,6 +5,7 @@ export type Lang = "en" | "el";
 type Dict = Record<string, string>;
 
 const translations: Record<Lang, Dict> = {
+  /* Αγγλικά */
   en: {
     // Nav
     "nav.home": "Home",
@@ -56,7 +57,7 @@ const translations: Record<Lang, Dict> = {
     // Projects
     "projects.eyebrow": "Portfolio",
     "projects.title": "Projects",
-    "projects.intro": "A working archive — websites I've built and small Unity 3D experiments along the way.",
+    "projects.intro": "Completed projects",
     
     // Contact
     "contact.eyebrow": "Contact",
@@ -156,7 +157,7 @@ const translations: Record<Lang, Dict> = {
 
     "projects.eyebrow": "Portfolio",
     "projects.title": "Έργα",
-    "projects.intro": "Ένα ζωντανό αρχείο — sites που έχω φτιάξει και μικρά πειράματα σε Unity 3D.",
+    "projects.intro": "Ολοκληρωμένα έργα",
 
     "contact.eyebrow": "Επικοινωνία",
     "contact.title.a": "Ας φτιάξουμε",
