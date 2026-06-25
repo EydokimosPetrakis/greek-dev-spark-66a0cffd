@@ -28,7 +28,7 @@ const translations: Record<Lang, Dict> = {
     "home.cta.work": "See my work",
     "home.cta.contact": "Get in touch",
     "home.toolkit": "Toolkit",
-    "home.toolkit.title": "Website craft, learning 3D.",
+    "home.toolkit.title": "I create websites in the following languages.",
     "home.years": "Years writing code",
     "home.shipped": "Shipped projects",
     "home.feedback.label": "Client feedback",
