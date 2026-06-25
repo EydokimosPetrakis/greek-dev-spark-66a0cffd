@@ -6,6 +6,7 @@ export type Project = {
   year: string;
   link?: string;
   featured?: boolean;
+  
 };
 
 export const projects: Project[] = [
@@ -27,6 +28,7 @@ export const projects: Project[] = [
     tags: ["TanStack Start", "React", "Tailwind v4"],
     year: "2025",
   },
+    /*
   {
     slug: "data-pipeline",
     title: "Python Data Pipeline",
@@ -43,6 +45,7 @@ export const projects: Project[] = [
     tags: ["C", "Embedded", "IoT"],
     year: "2024",
   },
+
   {
     slug: "react-component-lib",
     title: "React Component Library",
@@ -51,4 +54,5 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Storybook"],
     year: "2023",
   },
+  */
 ];
