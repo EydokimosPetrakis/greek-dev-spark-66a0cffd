@@ -15,7 +15,7 @@ const translations: Record<Lang, Dict> = {
     "nav.language": "Language",
 
     // Footer
-    "footer.copy": "Crafted with care.",
+    "footer.copy": "Collaboration 2greekdevs.gr",
 
     // Home
     "home.available": "Available for new projects",
@@ -118,7 +118,7 @@ const translations: Record<Lang, Dict> = {
     "nav.contact": "Επικοινωνία",
     "nav.language": "Γλώσσα",
 
-    "footer.copy": "Φτιαγμένο με μεράκι.",
+    "footer.copy": "Συνεργασία 2greekdevs.gr",
 
     "home.available": "Διαθέσιμος για νέα έργα",
     "home.hero.line1": "Website Developer",

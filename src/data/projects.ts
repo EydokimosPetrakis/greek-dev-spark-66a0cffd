@@ -15,7 +15,7 @@ export const projects: Project[] = [
     title: "More info",
     description:
       "Full-stack web platform for a developer collective — services, portfolio, and client onboarding flows.",
-    tags: ["React", "TailwindCSS", "Node.js"],
+    tags: ["React"],
     year: "2025",
     link: "https://2greekdevs.gr",
     featured: true,
@@ -25,7 +25,7 @@ export const projects: Project[] = [
     title: "Personal Portfolio",
     description:
       "This site. A bento-style portfolio built with TanStack Start, React 19, and a custom design system.",
-    tags: ["TanStack Start", "React", "Tailwind v4"],
+    tags: ["React"],
     year: "2025",
   },
     /*
