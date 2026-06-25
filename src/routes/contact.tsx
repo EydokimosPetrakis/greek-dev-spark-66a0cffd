@@ -9,11 +9,15 @@ import { useLang } from "@/i18n/LanguageContext";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Eydokimos Petrakis" },
-      { name: "description", content: "Get in touch with Eydokimos Petrakis for website development projects." },
-      { property: "og:title", content: "Contact — Eydokimos Petrakis" },
-      { property: "og:description", content: "Open for new projects and collaborations." },
+      { title: "Contact — Eydokimos Petrakis | Get in Touch" },
+      { name: "description", content: "Reach out to Eydokimos Petrakis for website development, React projects, and collaborations. Available for new work." },
+      { property: "og:title", content: "Contact — Eydokimos Petrakis | Get in Touch" },
+      { property: "og:description", content: "Open for new website projects and collaborations — reach out by email, Instagram, or LinkedIn." },
+      { property: "og:url", content: "https://greek-dev-spark.lovable.app/contact" },
+      { name: "twitter:title", content: "Contact — Eydokimos Petrakis" },
+      { name: "twitter:description", content: "Open for new website projects and collaborations." },
     ],
+    links: [{ rel: "canonical", href: "https://greek-dev-spark.lovable.app/contact" }],
   }),
   component: ContactPage,
 });
