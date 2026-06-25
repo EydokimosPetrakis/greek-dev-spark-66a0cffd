@@ -6,11 +6,15 @@ import { useLang } from "@/i18n/LanguageContext";
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects — Eydokimos Petrakis" },
-      { name: "description", content: "Selected websites by Eydokimos Petrakis and early Unity 3D experiments." },
-      { property: "og:title", content: "Projects — Eydokimos Petrakis" },
-      { property: "og:description", content: "Websites built with React & Tailwind, plus learning projects in Unity." },
+      { title: "Projects — Eydokimos Petrakis | Web & Unity Work" },
+      { name: "description", content: "Selected websites built by Eydokimos Petrakis with React & Tailwind, plus early Unity 3D experiments and game prototypes." },
+      { property: "og:title", content: "Projects — Eydokimos Petrakis | Web & Unity Work" },
+      { property: "og:description", content: "Websites built with React & Tailwind, plus learning projects in Unity 3D." },
+      { property: "og:url", content: "https://greek-dev-spark.lovable.app/projects" },
+      { name: "twitter:title", content: "Projects — Eydokimos Petrakis" },
+      { name: "twitter:description", content: "Websites built with React & Tailwind, plus learning projects in Unity 3D." },
     ],
+    links: [{ rel: "canonical", href: "https://greek-dev-spark.lovable.app/projects" }],
   }),
   component: ProjectsPage,
 });
