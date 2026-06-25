@@ -9,8 +9,14 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Eydokimos Petrakis — Website Developer & Unity 3D" },
-      { name: "description", content: "Website Developer crafting modern sites and learning 3D game dev with Unity." },
+      { name: "description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
+      { property: "og:title", content: "Eydokimos Petrakis — Website Developer & Unity 3D" },
+      { property: "og:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
+      { property: "og:url", content: "https://greek-dev-spark.lovable.app/" },
+      { name: "twitter:title", content: "Eydokimos Petrakis — Website Developer & Unity 3D" },
+      { name: "twitter:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
     ],
+    links: [{ rel: "canonical", href: "https://greek-dev-spark.lovable.app/" }],
   }),
   component: Index,
 });
