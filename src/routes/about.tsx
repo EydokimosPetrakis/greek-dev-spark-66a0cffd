@@ -20,9 +20,8 @@ export const Route = createFileRoute("/about")({
 function AboutPage() {
   const { t } = useLang();
   const skills = [
-    { group: t("about.skills.web"), items: ["HTML", "CSS", "TailwindCSS", "JavaScript", "React"] },
-    { group: t("about.skills.game"), items: ["Unity", "C#", "3D Modeling"] },
-    { group: t("about.skills.tools"), items: ["Git", "VS Code", "Figma"] },
+    { group: t("about.skills.web"), items: ["HTML", "CSS", "JavaScript", "React"] },
+    { group: t("about.skills.tools"), items: ["Git", "VS Code"] },
   ];
 
   return (
