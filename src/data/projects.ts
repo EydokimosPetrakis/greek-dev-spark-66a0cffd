@@ -14,7 +14,7 @@ export const projects: Project[] = [
     slug: "2greekdevs-platform",
     title: "More info",
     description:
-      "Full-stack web platform for a developer collective — services, portfolio, and client onboarding flows.",
+      "An information platform for a team of developers.",
     tags: ["React"],
     year: "2025",
     link: "https://2greekdevs.gr",
@@ -25,7 +25,7 @@ export const projects: Project[] = [
     title: "Personal Portfolio",
     description:
       "This site. A bento-style portfolio built with TanStack Start, React 19, and a custom design system.",
-    tags: ["React"],
+    tags: ["React", "TypeScript"],
     year: "2025",
   },
     /*
