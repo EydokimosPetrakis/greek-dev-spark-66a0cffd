@@ -39,7 +39,7 @@ function Index() {
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold leading-[0.95] max-w-5xl">
           {t("home.hero.line1")}<br />
           {t("home.hero.line2a")} <span className="text-mint">{t("home.hero.clean")}</span> {t("home.hero.line2b")}<br />
-          <span className="italic font-light">{t("home.hero.learning")}</span> {t("home.hero.line3")}
+          
         </h1>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link

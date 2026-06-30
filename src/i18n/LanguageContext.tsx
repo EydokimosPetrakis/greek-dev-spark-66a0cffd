@@ -22,9 +22,8 @@ const translations: Record<Lang, Dict> = {
     "home.hero.line1": "Website Developer",
     "home.hero.line2a": "building",
     "home.hero.clean": "clean",
-    "home.hero.line2b": "sites &",
-    "home.hero.learning": "learning",
-    "home.hero.line3": "Unity 3D.",
+    "home.hero.line2b": "sites",
+
     "home.cta.work": "See my work",
     "home.cta.contact": "Get in touch",
     "home.toolkit": "Toolkit",
@@ -105,6 +104,12 @@ const translations: Record<Lang, Dict> = {
   },
   /* Ελληνικά */
   el: {
+
+    "home.hero.line1": "Προγραμματιστής ιστοσελίδων",
+    "home.hero.line2a": "δημιουργία",
+    "home.hero.clean": "καθαρών",
+    "home.hero.line2b": "ιστοσελίδων",
+
     "nav.home": "Αρχική",
     "nav.projects": "Έργα",
     "nav.about": "Σχετικά",
