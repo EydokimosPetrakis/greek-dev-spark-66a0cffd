@@ -145,7 +145,7 @@ const translations: Record<Lang, Dict> = {
     "about.p1.a": "Είμαι ",
     "about.p1.role": "Website Developer",
     "about.p1.b": " με αγάπη στα καθαρά layouts, στο προσεγμένο UI και στα sites που δείχνουν φροντισμένα.",
-    "about.p2.a": "Δουλεύω με React, Tailwind και σύγχρονη JavaScript για responsive, προσβάσιμες ιστοσελίδες — και αυτό το διάστημα τα βράδια μαθαίνω ",
+    "about.p2.a": "Δουλεύω με React και σύγχρονη JavaScript για responsive και προσβάσιμες ιστοσελίδες ",
     "about.p2.unity": "Unity",
     "about.p2.and": " και ",
     "about.p2.cs": "C#",
