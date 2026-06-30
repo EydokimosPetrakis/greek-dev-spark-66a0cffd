@@ -8,13 +8,13 @@ import { useLang } from "@/i18n/LanguageContext";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Eydokimos Petrakis — Website Developer & Unity 3D" },
-      { name: "description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
-      { property: "og:title", content: "Eydokimos Petrakis — Website Developer & Unity 3D" },
-      { property: "og:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
+      { title: "Eydokimos Petrakis — Website Developer" },
+      { name: "description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting sites with React and other languages." },
+      { property: "og:title", content: "Eydokimos Petrakis — Website Developer" },
+      { property: "og:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting sites with React and other languages." },
       { property: "og:url", content: "https://greek-dev-spark.lovable.app/" },
-      { name: "twitter:title", content: "Eydokimos Petrakis — Website Developer & Unity 3D" },
-      { name: "twitter:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting modern React & Tailwind sites and learning Unity 3D game development." },
+      { name: "twitter:title", content: "Eydokimos Petrakis — Website Developer" },
+      { name: "twitter:description", content: "Portfolio of Eydokimos Petrakis, a Website Developer crafting sites with React and other languages." },
     ],
     links: [{ rel: "canonical", href: "https://greek-dev-spark.lovable.app/" }],
   }),
