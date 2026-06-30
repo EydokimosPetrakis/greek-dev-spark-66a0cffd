@@ -105,10 +105,7 @@ const translations: Record<Lang, Dict> = {
   /* Ελληνικά */
   el: {
 
-    "home.hero.line1": "Προγραμματιστής ιστοσελίδων",
-    "home.hero.line2a": "δημιουργία",
-    "home.hero.clean": "καθαρών",
-    "home.hero.line2b": "ιστοσελίδων",
+ 
 
     "nav.home": "Αρχική",
     "nav.projects": "Έργα",
@@ -119,10 +116,10 @@ const translations: Record<Lang, Dict> = {
     "footer.copy": "Συνεργασία 2greekdevs.gr",
 
     "home.available": "Διαθέσιμος για νέα έργα",
-    "home.hero.line1": "Website Developer",
-    "home.hero.line2a": "φτιάχνω",
-    "home.hero.clean": "καθαρά",
-    "home.hero.line2b": "sites &",
+    "home.hero.line1": "Προγραμματιστής ιστοσελίδων",
+    "home.hero.line2a": "δημιουργία",
+    "home.hero.clean": "καθαρών",
+    "home.hero.line2b": "ιστοσελίδων",
     /* "home.hero.learning": "", Κενό */
     "home.hero.line3": "Unity 3D.",
     "home.cta.work": "Δες τη δουλειά μου",
