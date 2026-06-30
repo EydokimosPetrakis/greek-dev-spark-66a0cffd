@@ -144,11 +144,11 @@ const translations: Record<Lang, Dict> = {
     "about.p1.role": "Website Developer",
     "about.p1.b": " με αγάπη στα καθαρά layouts, στο προσεγμένο UI και στα sites που δείχνουν φροντισμένα.",
     "about.p2.a": "Δουλεύω με React και σύγχρονη JavaScript για responsive και προσβάσιμες ιστοσελίδες ",
-    "about.p2.unity": "Unity",
+    /*"about.p2.unity": "Unity",
     "about.p2.and": " και ",
     "about.p2.cs": "C#",
     "about.p2.b": " για να φτιάξω το πρώτο μου 3D παιχνίδι.",
-    "about.p3": "Ζω στην Ελλάδα και είμαι ανοιχτός για web έργα, freelance δουλειές και συνεργασίες σε μικρά indie games.",
+    "about.p3": "Ζω στην Ελλάδα και είμαι ανοιχτός για web έργα, freelance δουλειές και συνεργασίες σε μικρά indie games.",*/
     "about.skills.web": "Web",
     "about.skills.game": "Παιχνίδια",
     "about.skills.tools": "Εργαλεία",
