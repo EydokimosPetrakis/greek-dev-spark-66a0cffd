@@ -29,7 +29,7 @@ function Index() {
   const rest = projects.filter((p) => !p.featured).slice(0, 4);
 
   return (
-    <div className="max-w-7xl mx-auto px-6 pt-16 sm:pt-24">
+    <div className="max-w-5xl mx-auto px-6 pt-16 sm:pt-24">
       {/* HERO */}
       <section className="relative">
         <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-mint font-medium mb-6">
