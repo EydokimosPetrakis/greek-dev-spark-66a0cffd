@@ -99,54 +99,23 @@ function ContactPage() {
       </form>
 
 
-      <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {channels.map((c) => {
-          const isEmail = c.label === "Email";
-          const cardInner = (
-            <>
-              <div className="flex items-center justify-between">
-                <c.icon className="w-5 h-5 text-mint" />
-                <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-mint group-hover:-translate-y-1 group-hover:translate-x-1 transition-all" />
-              </div>
-              <div className="mt-6 text-sm text-muted-foreground">{c.label}</div>
-              <div className="font-display text-lg font-semibold">{c.value}</div>
-            </>
-          );
-
-          if (isEmail) {
-            return (
-              <form
-                key={c.label}
-                action={FORMSPREE_ACTION}
-                method="POST"
-                className="mt-12 p-6 sm:p-8 rounded-2xl bg-surface border border-border/60 space-y-6"
-              >
-                <input type="hidden" name="name" value="Contact page — Email button" />
-                <input type="hidden" name="email" value={RECIPIENT} />
-                <input type="hidden" name="message" value="Quick contact request sent from the Email button on the contact page." />
-                <input type="text" name="_gotcha" className="hidden" tabIndex={-1} autoComplete="off" />
-                <button
-                  type="submit"
-                  className="group w-full text-left cursor-pointer"
-                >
-                  {cardInner}
-                </button>
-              </form>
-            );
-          }
-
-          return (
-            <a
-              key={c.label}
-              href={c.href}
-              target="_blank"
-              rel="noreferrer"
-              className="group p-6 rounded-2xl bg-surface border border-border/60 hover:border-mint/50 transition-colors"
-            >
-              {cardInner}
-            </a>
-          );
-        })}
+      <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        {channels.map((c) => (
+          <a
+            key={c.label}
+            href={c.href}
+            target="_blank"
+            rel="noreferrer"
+            className="group p-6 rounded-2xl bg-surface border border-border/60 hover:border-mint/50 transition-colors"
+          >
+            <div className="flex items-center justify-between">
+              <c.icon className="w-5 h-5 text-mint" />
+              <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-mint group-hover:-translate-y-1 group-hover:translate-x-1 transition-all" />
+            </div>
+            <div className="mt-6 text-sm text-muted-foreground">{c.label}</div>
+            <div className="font-display text-lg font-semibold">{c.value}</div>
+          </a>
+        ))}
       </div>
 
     </div>
