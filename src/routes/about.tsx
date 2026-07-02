@@ -36,7 +36,9 @@ function AboutPage() {
             <span className="text-foreground font-medium">{t("about.p1.role")}</span>
             {t("about.p1.b")}
           </p>
-          
+          <p>
+            {t("about.p2.a")}
+          </p>
         </div>
 
         <aside className="space-y-6">
