@@ -1,15 +1,21 @@
 {
-  "name": "tanstack_start_ts",
+
+  "name": "vite_react_shadcn_ts",
+  "homepage": "https://your-username.github.io/your-repo-name",
   "private": true,
-  "sideEffects": false,
+  "version": "0.0.0",
   "type": "module",
+
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
+    "dev": "vite",
+    "build": "vite build && npx shx cp dist/index.html dist/404.html",
     "build:dev": "vite build --mode development",
-    "preview": "vite preview",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "host": "vite --host",
+    "update-browserslist": "npx update-browserslist-db@latest"
   },
   "dependencies": {
     "@cloudflare/vite-plugin": "^1.25.5",

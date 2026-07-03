@@ -22,7 +22,7 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
-const FORMSPREE_ACTION = "https://formspree.io/f/mykaawey";
+const FORMSPREE_ACTION = "https://formspree.io/f/xnjklnbw";
 
 const channels = [
   { icon: Instagram, label: "Instagram", value: "instagram/eydokimos", href: "https://www.instagram.com/eydokim0s_07/" },
