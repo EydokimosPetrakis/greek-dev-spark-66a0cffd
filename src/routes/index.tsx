@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ProjectCard } from "@/components/ProjectCard";
+import { FeedbackSection } from "@/components/FeedbackSection";
 import { projects } from "@/data/projects";
 import { ArrowRight, Code2, Sparkles, Star, Terminal } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
@@ -79,20 +80,20 @@ function Index() {
           </div>
         </div>
 
-        <div className="lg:col-span-2 lg:row-span-2 flex flex-col gap-4">
-          <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between flex-1">
-            <Terminal className="w-5 h-5 text-mint" />
-            <div>
-              <div className="text-3xl font-display font-bold">5+</div>
-              <div className="text-sm text-muted-foreground">{t("home.years")}</div>
-            </div>
+        <div className="hidden"></div>
+
+        <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
+          <Terminal className="w-5 h-5 text-mint" />
+          <div>
+            <div className="text-3xl font-display font-bold">5+</div>
+            <div className="text-sm text-muted-foreground">{t("home.years")}</div>
           </div>
-          <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between flex-1">
-            <Sparkles className="w-5 h-5 text-mint" />
-            <div>
-              <div className="text-3xl font-display font-bold">2+</div>
-              <div className="text-sm text-muted-foreground">{t("home.shipped")}</div>
-            </div>
+        </div>
+        <div className="p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between">
+          <Sparkles className="w-5 h-5 text-mint" />
+          <div>
+            <div className="text-3xl font-display font-bold">2+</div>
+            <div className="text-sm text-muted-foreground">{t("home.shipped")}</div>
           </div>
         </div>
         <div className="sm:col-span-2 p-6 rounded-2xl bg-surface border border-border/60 flex flex-col justify-between gap-3">
@@ -133,7 +134,7 @@ function Index() {
         </div>
       </section>
 
-      
+      <FeedbackSection />
     </div>
   );
 }
