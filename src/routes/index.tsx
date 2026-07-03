@@ -133,7 +133,7 @@ function Index() {
         </div>
       </section>
 
-      <FeedbackSection />
+      
     </div>
   );
 }
