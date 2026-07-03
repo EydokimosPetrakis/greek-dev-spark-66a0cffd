@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ProjectCard } from "@/components/ProjectCard";
-import { FeedbackSection } from "@/components/FeedbackSection";
 import { projects } from "@/data/projects";
 import { ArrowRight, Code2, Sparkles, Star, Terminal } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
