@@ -26,7 +26,7 @@ const FORMSPREE_ACTION = "https://formspree.io/f/mykaawey";
 
 const channels = [
   { icon: Instagram, label: "Instagram", value: "instagram/eydokimos", href: "https://www.instagram.com/eydokim0s_07/" },
-  { icon: Linkedin, label: "LinkedIn", value: "Eydokimos Petrakis", href: "https://www.linkedin.com/in/master-dev-1191a4321/" },
+  { icon: Linkedin, label: "LinkedIn", value: "Eydokimos Petrakis", href: "http://linkedin.com/in/master-dev-1191a4321" },
 ];
 
 function ContactPage() {
