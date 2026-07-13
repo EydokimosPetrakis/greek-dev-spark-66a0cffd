@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://greek-dev-spark.lovable.app/sitemap.xml
